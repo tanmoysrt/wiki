@@ -10,6 +10,16 @@ frappe.ui.form.on("Wiki Space", {
         frm.call("clone_wiki_space_in_background", { new_space_route: value });
       });
     });
+
+    frm.add_custom_button("Export To Git", () => {
+      frm.call("export_to_git");
+    });
+
+    frm.add_custom_button("Sync From Folder", () => {
+      frm.call("sync_from_folder").then(() => {
+        frm.reload_doc();
+      });
+    });
   },
 
   onload_post_render: function (frm) {
@@ -20,7 +30,7 @@ frappe.ui.form.on("Wiki Space", {
     frm.fields_dict.navbar_items.grid.update_docfield_property(
       "parent_label",
       "options",
-      frm.events.get_parent_options(frm, "navbar_items"),
+      frm.events.get_parent_options(frm, "navbar_items")
     );
   },
 

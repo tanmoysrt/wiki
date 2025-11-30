@@ -26,6 +26,24 @@ from wiki.wiki.doctype.wiki_settings.wiki_settings import get_all_spaces
 
 
 class WikiPage(WebsiteGenerator):
+	# begin: auto-generated types
+	# This code is auto-generated. Do not modify anything in this block.
+
+	from typing import TYPE_CHECKING
+
+	if TYPE_CHECKING:
+		from frappe.types import DF
+
+		allow_guest: DF.Check
+		content: DF.MarkdownEditor
+		meta_description: DF.SmallText | None
+		meta_image: DF.AttachImage | None
+		meta_keywords: DF.SmallText | None
+		published: DF.Check
+		route: DF.Data
+		title: DF.Data
+	# end: auto-generated types
+
 	def before_save(self):
 		if old_title := frappe.db.get_value("Wiki Page", self.name, "title"):
 			if old_title != self.title:
