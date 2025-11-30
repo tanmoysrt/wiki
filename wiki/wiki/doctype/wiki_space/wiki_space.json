@@ -21,7 +21,16 @@
   "light_mode_logo",
   "dark_mode_logo",
   "section_break_fhui",
-  "navbar_items"
+  "navbar_items",
+  "git_sync_tab",
+  "column_break_ygbi",
+  "git_subfolder",
+  "last_synced_git_commit",
+  "column_break_vthf",
+  "git_branch",
+  "git_url",
+  "git_username",
+  "git_password"
  ],
  "fields": [
   {
@@ -96,11 +105,54 @@
   {
    "fieldname": "section_break_z5nn",
    "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "git_sync_tab",
+   "fieldtype": "Tab Break",
+   "label": "Git Sync"
+  },
+  {
+   "fieldname": "column_break_vthf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "git_subfolder",
+   "fieldtype": "Data",
+   "label": "Git Subfolder"
+  },
+  {
+   "fieldname": "column_break_ygbi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "git_branch",
+   "fieldtype": "Data",
+   "label": "Git Branch"
+  },
+  {
+   "fieldname": "last_synced_git_commit",
+   "fieldtype": "Data",
+   "label": "Last Synced Git Commit"
+  },
+  {
+   "fieldname": "git_url",
+   "fieldtype": "Data",
+   "label": "Git URL"
+  },
+  {
+   "fieldname": "git_username",
+   "fieldtype": "Data",
+   "label": "Git Username"
+  },
+  {
+   "fieldname": "git_password",
+   "fieldtype": "Password",
+   "label": "Git Password"
   }
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-07-30 00:06:22.631960",
+ "modified": "2025-11-30 03:37:52.187799",
  "modified_by": "Administrator",
  "module": "Wiki",
  "name": "Wiki Space",
